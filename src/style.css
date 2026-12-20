@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  background-color: #0c1122;
+  overflow: hidden;
+}
+
+#app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#app canvas {
+  image-rendering: auto !important;
+}
+
+#app:fullscreen,
+#app:-webkit-full-screen {
+  width: 100vw;
+  height: 100vh;
+  background-color: #0c1122;
+}
